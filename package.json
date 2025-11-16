@@ -30,11 +30,11 @@
     },
     "devDependencies": {
         "babel-eslint": "^10.0.1",
-        "eslint": "^5.16.0",
+        "eslint": "^9.39.1",
         "eslint-config-airbnb-base": "^13.1.0",
         "eslint-plugin-import": "^2.17.2",
         "eslint-plugin-vue": "^5.2.2",
-        "laravel-mix": "^2.1.14",
+        "laravel-mix": "^6.0.49",
         "npm": "^6.9.0"
     }
 }
